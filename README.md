@@ -15,7 +15,7 @@ Think NCO, not general: in the trenches with the team, shipping under real const
 | **[mnemos](https://github.com/anthony-maio/mnemos)** | Local-first memory for coding agents with project, workspace, and global scopes (`v0.7.0`) | `pip install mnemos-memory` |
 | **[cartograph](https://github.com/anthony-maio/cartograph)** | Static repo mapping and task-focused source packets (`v1.3.0` + native Hermes plugin) | `npm i -g @anthony-maio/cartograph` |
 | **[pulldown](https://github.com/anthony-maio/pulldown)** | HTTP-first web content to Markdown with optional Chromium rendering (`v0.5.0` + Hermes plugin) | `pip install "pulldown[mcp]"` |
-| **[gadsby](https://github.com/anthony-maio/gadsby)** | Local Markdown AI-slop linter and Apache-2.0 Gemma 4 E4B dual-LoRA prose editor (`v1.1.0`) | `pip install gadsby` |
+| **[gadsby](https://github.com/anthony-maio/gadsby)** | Local Markdown AI-slop linter and Apache-2.0 Gemma 4 E4B dual-LoRA prose editor (`v1.1.0`) | `pip install gadsby` (+ [weights](https://huggingface.co/anthonym21/gadsby-gemma4-v1)) |
 | **[halobot](https://github.com/anthony-maio/halobot)** | MCP Discord channel so agents can ask questions and wait for replies in threads | `npm i -g @anthony-maio/halobot` |
 | **[slipcore](https://github.com/anthony-maio/slipcore)** | Compact, explicit message protocol SDK for multi-agent coordination | `pip install slipcore` |
 
